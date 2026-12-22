@@ -1,0 +1,5 @@
+# gitconfig (ping-cfg-scout) - default timeout 2400ms, retries=4
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
